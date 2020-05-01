@@ -19,6 +19,10 @@ There is a lot of BS (pardon me) written on how and why a certain grep tool is o
 
 Yes. Its speed will continue to improve and features will be added. I have ideas to add new stuff.
 
+## Where can I find the tutorial, documentation, and examples?
+
+It's all in one [README](https://github.com/Genivia/ugrep#table-of-contents) on GitHub.
+
 ## Can I help?
 
 Absolutely! There are many ways to contribute. I may also post information on work in progress. Me or someone in the team may ask for help now and then. So check it out or contact me directly.
