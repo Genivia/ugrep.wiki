@@ -22,3 +22,5 @@ Yes. Its speed will continue to improve and features will be added. I have ideas
 ## Can I help?
 
 Absolutely! There are many ways to contribute. I may also post information on work in progress. Me or someone in the team may ask for help now and then. So check it out or contact me directly.
+
+-- Robert
