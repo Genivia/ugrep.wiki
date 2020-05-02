@@ -17,7 +17,7 @@ There is a lot of BS (pardon me) written on how and why a certain grep tool is o
 
 ## What's new?
 
-It's fast but also offers more features than other grep tools. It's not just _"I like it because it has smarter defaults such has colors and recursion"_. Duh... those folks probably never heard of shell aliases to enable options they like by default.
+It's fast but also offers more user-friendly features than other grep tools. It's not just trivial stuff such as _"I like it because it has a short name and smarter defaults such has colors and recursion"_ as some people claim about their choice of xyzgrep. Duh... those folks probably never heard of shell aliases to enable options they like by default.
 
 Seriously, here are a few  examples of what's new.
 
