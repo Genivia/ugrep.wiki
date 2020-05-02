@@ -1,5 +1,3 @@
-Welcome to the 🔍 ugrep wiki!
-
 ## What does the initial U stand for in ugrep?
 
 U name it. The U wasn’t used by any other grep tools I could find, so “ugrep” was a logical choice. But if you really must, take a pick:
