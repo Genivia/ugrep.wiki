@@ -4,7 +4,7 @@ Welcome to the 🔍 ugrep wiki!
 
 U name it. The U wasn’t used by any other grep tools I could find, so “ugrep” was a logical choice. But if you really must, take a pick:
 
-- User friendly grep (yes it is, but this is somewhat subjective)
+- User friendly grep (yes it is, but that is somewhat subjective)
 - Universal grep (sounds too grandiose)
 - Ultra grep (too extreme)
 - Uberty grep (too plenty, too über)
