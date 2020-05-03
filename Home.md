@@ -26,7 +26,7 @@ Option `-Q` opens a *query UI* to search files and select results to output:
 ![](https://www.genivia.com/images/scranim.gif)
 <br>
 <br>
-Option `-t` searches files by *file type* and *pre-defined source code search patterns* can be searched with option `-f`:
+Option `-t` searches files by *file type* and *predefined source code search patterns* can be specified with option `-f`:
 <br>
 <img src="https://www.genivia.com/images/scr1.png" width="570" alt="">
 <br>
