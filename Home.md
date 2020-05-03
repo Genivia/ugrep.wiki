@@ -21,27 +21,27 @@ It's fast but also offers more user-friendly features than other grep tools. It'
 
 Seriously, here are a few  examples of what's new.
 
-Option `-Q` opens a **query UI** to search files and select results to output:
+Option `-Q` opens a *query UI* to search files and select results to output:
 <br>
 ![](https://www.genivia.com/images/scranim.gif)
 <br>
 <br>
-Option `-t` searches files by **file type** and **pre-defined source code search patterns** can be searched with option `-f`:
+Option `-t` searches files by *file type* and *pre-defined source code search patterns* can be searched with option `-f`:
 <br>
 <img src="https://www.genivia.com/images/scr1.png" width="570" alt="">
 <br>
 <br>
-Option `-z` searches **archives** (cpio, pax, tar, zip) and **compressed files** (zip, gz, bz2, xz, lzma, Z):
+Option `-z` searches *archives* (cpio, pax, tar, zip) and *compressed files* (zip, gz, bz2, xz, lzma, Z):
 <br>
 <img src="https://www.genivia.com/images/scr2.png" width="570" alt="">
 <br>
 <br>
-Options `-U`, `-W` and `-X` search **binary files**, displayed as **hexdumps**:
+Options `-U`, `-W` and `-X` search *binary files*, displayed as *hexdumps*:
 <br>
 <img src="https://www.genivia.com/images/scr3.png" width="570" alt="">
 <br>
 <br>
-Option `--filter` searches **pdf and office documents**:
+Option `--filter` searches *pdf and office documents*:
 <br>
 <img src="https://www.genivia.com/images/scr4.png" width="570" alt="">
 
