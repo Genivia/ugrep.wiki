@@ -17,7 +17,7 @@ There is a lot of BS (pardon me) written on how and why a certain grep tool is o
 
 ## Is ugrep reliable and stable?
 
-Over 1000 test cases are evaluated when you install ugrep. We at our lab (and many others) use, test, and evaluate ugrep regularly. It also meets the highest quality standards (A+) for C++ source code according to [LGTM](https://lgtm.com/projects/g/Genivia/ugrep/context:cpp).
+Over 1000 test cases are evaluated when you install ugrep. We at our lab (and many others) use, test, and evaluate ugrep regularly. It also meets the highest quality standards (A+) for C++ source code according to [lgtm](https://lgtm.com/projects/g/Genivia/ugrep/context:cpp).
 
 ## What's new?
 
