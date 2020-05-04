@@ -15,6 +15,10 @@ U name it. The U wasn’t used by any other grep tools I could find, so “ugrep
 
 There is a lot of BS (pardon me) written on how and why a certain grep tool is or is not fast. It depends. The simple answer is that the latest CPU generations made many of the classic string matching algorithms obsolete. Exploiting modern CPU hardware gives a relatively easy performance gain, i.e. combining the power of SIMD and multi-threading. However, ugrep uses new methods from our research lab to avoid costly CPU branching (branches that are hard to predict by the CPU's branch predictor), in favor of using specialized logic and arithmetic hashing techniques to predict matches before attempting a more expensive regex pattern match. When a possible match is predicted, a pattern match is performed with [RE/flex](https://github.com/Genivia/RE-flex). This DFA-based regex library is much faster than other libraries such as PCRE2, even when PCRE2's JIT is enabled. Also, worker threads are optimally load balanced with "lock-free job stealing" and asynchronous IO to minimize overhead.
 
+## Is ugrep reliable and stable?
+
+Over 1000 test cases are evaluated when you install ugrep. We at our lab (and many others) use, test, and evaluate ugrep regularly. It also meets the highest quality standards (A+) for C++ source code according to [LGTM](https://lgtm.com/projects/g/Genivia/ugrep/context:cpp).
+
 ## What's new?
 
 It's fast but also offers more user-friendly features than other grep tools. It's not just trivial stuff such as _"I like it because it has a short name and smarter defaults such as colors and recursion"_ as some people claim about their favorite choice of xyzgrep. Duh... those folks probably never heard of shell aliases to default-enable options they like.
