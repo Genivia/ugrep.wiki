@@ -4,8 +4,8 @@ Welcome to the 🔍 ugrep wiki!
 
 U name it. The U wasn’t used by any other grep tools I could find, so “ugrep” was a logical choice. But if you really must, take a pick:
 
-- User friendly grep (yes it is, but that is somewhat subjective)
-- Universal grep (yes it supports features of competing greps, but sounds too grandiose)
+- User friendly grep (yes it is, but that's not the only goal)
+- Universal grep (yes, it supports features of competing greps, but sounds too grandiose)
 - Ultra grep (too extreme)
 - Uberty grep (too plenty, too über)
 - Unzymotic grep (too fab)
