@@ -8,17 +8,6 @@ Yes, ugrep is typically faster than other grep for common search patterns. See [
 
 Over 1000 test cases are evaluated when you install ugrep. We at our lab (and many others) use, test, and evaluate ugrep regularly and we cannot accept errors. It also meets the highest quality standards (A+) for C++ source code according to [lgtm](https://lgtm.com/projects/g/Genivia/ugrep/context:cpp).
 
-## What does the initial U stand for in ugrep?
-
-U name it. The U wasn’t used by any other grep tools I could find, so “ugrep” was a logical choice. But if you really must, take a pick:
-
-- User friendly grep (yes it is, but that's not the only goal)
-- Universal grep (yes, it supports features of competing greps, but what does Universal really mean?)
-- Ultra grep (too extreme)
-- Uberty grep (too plenty, too über)
-- Unzymotic grep (too fab)
-- u grep (just about right)
-
 ## What's new?
 
 It's fast but also offers more user-friendly features than other grep tools. It's not just trivial stuff such as _"I like it because it has a short name and smarter defaults such as colors and recursion"_ as some people claim about their favorite choice of xyzgrep. Duh... those folks probably never heard of shell aliases to default-enable options they like.
@@ -56,6 +45,17 @@ Yes. Its speed will continue to improve and features will be added. I have ideas
 ## Where can I find the tutorial, documentation, and examples?
 
 It's all in one [README](https://github.com/Genivia/ugrep#table-of-contents) on GitHub.
+
+## What does the initial U stand for in ugrep?
+
+U name it. The U wasn’t used by any other grep tools I could find, so “ugrep” was a logical choice. But if you really must, take a pick:
+
+- User friendly grep (yes it is, but that's not the only goal)
+- Universal grep (yes, it supports features of competing greps, but what does Universal really mean?)
+- Ultra grep (too extreme)
+- Uberty grep (too plenty, too über)
+- Unzymotic grep (too fab)
+- u grep (just about right)
 
 ## Can I help?
 
