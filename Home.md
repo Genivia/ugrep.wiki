@@ -1,13 +1,13 @@
 Welcome to the 🔍 ugrep wiki!
 
-This is an incredibly fun project to work on, to explore new search algorithms and ideas.
+This is an incredibly fun project to work on to code our new efficient search algorithms.
 
 ## What does the initial U stand for in ugrep?
 
 U name it. The U wasn’t used by any other grep tools I could find, so “ugrep” was a logical choice. But if you really must, take a pick:
 
 - User friendly grep (yes it is, but that's not the only goal)
-- Universal grep (yes, it supports features of competing greps, but sounds too grandiose)
+- Universal grep (yes, it supports features of competing greps, but what does Universal really mean?)
 - Ultra grep (too extreme)
 - Uberty grep (too plenty, too über)
 - Unzymotic grep (too fab)
@@ -15,17 +15,17 @@ U name it. The U wasn’t used by any other grep tools I could find, so “ugrep
 
 ## Why is ugrep fast, aren't all grep just as fast?
 
-Yes, ugrep is faster than other grep for common searches. See [speed comparisons](https://github.com/Genivia/ugrep#speed). Ugrep uses new methods from our research lab to avoid costly CPU branching (branches that are hard to predict by the CPU's branch predictor), in favor of using specialized logic and arithmetic hashing techniques to predict matches before attempting a more expensive regex pattern match. When a possible match is predicted, a pattern match is performed with [RE/flex](https://github.com/Genivia/RE-flex). This DFA-based regex library is much faster than other libraries such as PCRE2, even when PCRE2's JIT is enabled. Also, worker threads are optimally load balanced with "lock-free job stealing" and asynchronous IO to minimize overhead.
+Yes, ugrep is faster than other grep for common searches. See [speed comparisons](https://github.com/Genivia/ugrep#speed). Ugrep uses new methods from our research lab. For example to avoid costly CPU branching (branches that are hard to predict by the CPU's branch predictor) in favor of using specialized logic and arithmetic hashing techniques to predict matches before attempting a more expensive regex pattern match. When a possible match is predicted, a pattern match is performed with [RE/flex](https://github.com/Genivia/RE-flex). This DFA-based regex library is much faster than other libraries such as PCRE2, even when PCRE2's JIT is enabled. Also, worker threads are optimally load balanced with "lock-free job stealing" and efficient non-blocking/buffered asynchronous IO to avoid synchronization latencies.
 
 ## Is ugrep reliable and stable?
 
-Over 1000 test cases are evaluated when you install ugrep. We at our lab (and many others) use, test, and evaluate ugrep regularly. It also meets the highest quality standards (A+) for C++ source code according to [lgtm](https://lgtm.com/projects/g/Genivia/ugrep/context:cpp).
+Over 1000 test cases are evaluated when you install ugrep. We at our lab (and many others) use, test, and evaluate ugrep regularly and we cannot accept errors. It also meets the highest quality standards (A+) for C++ source code according to [lgtm](https://lgtm.com/projects/g/Genivia/ugrep/context:cpp).
 
 ## What's new?
 
 It's fast but also offers more user-friendly features than other grep tools. It's not just trivial stuff such as _"I like it because it has a short name and smarter defaults such as colors and recursion"_ as some people claim about their favorite choice of xyzgrep. Duh... those folks probably never heard of shell aliases to default-enable options they like.
 
-Seriously, here are a few  examples of what's new.
+Seriously, here are a few examples of what's new.
 
 Option `-Q` opens a *query UI* to search files and select results to output:
 <br>
