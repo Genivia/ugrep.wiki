@@ -4,9 +4,9 @@ Welcome to the 🔍 ugrep wiki!
 
 Yes, ugrep is typically faster than other grep for common search patterns. See [speed comparisons](https://github.com/Genivia/ugrep#speed). Ugrep uses new methods from our research lab. For example to avoid costly CPU branching (branches that are hard to predict by the CPU's branch predictor) in favor of using specialized logic and arithmetic hashing techniques to predict matches before attempting a more expensive regex pattern match. When a possible match is predicted, a pattern match is performed with [RE/flex](https://github.com/Genivia/RE-flex). This DFA-based regex library is much faster than other libraries such as PCRE2, even when PCRE2's JIT is enabled. Also, ugrep's worker threads are optimally load balanced with "lock-free job stealing" and by utilizing efficient non-blocking/buffered asynchronous IO to avoid synchronization latencies.
 
-## Is ugrep reliable and stable?
+## Is ugrep mature and stable?
 
-Over 1000 test cases are evaluated when you install ugrep. We at our lab (and many others) use, test, and evaluate ugrep regularly and we cannot accept errors. It also meets the highest quality standards (A+) for C++ source code according to [lgtm](https://lgtm.com/projects/g/Genivia/ugrep/context:cpp).
+Over 1000 test cases are evaluated when you install ugrep. We at our lab (and many others) use, test, and evaluate ugrep regularly and we cannot accept errors. The [RE/flex library](https://github.com/Genivia/RE-flex)  used by ugrep for pattern matching has been around for several years. Ugrep also meets the highest quality standards (A+) for C++ source code according to [lgtm](https://lgtm.com/projects/g/Genivia/ugrep/context:cpp).
 
 ## What's new?
 
