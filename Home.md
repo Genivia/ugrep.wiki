@@ -51,14 +51,16 @@ It's all in one [README](https://github.com/Genivia/ugrep#table-of-contents) on 
 U name it. The U wasn’t used by any other grep tools I could find, so “ugrep” was a logical choice. But if you really must, take a pick:
 
 - User friendly grep (yes it is, but that's not the only goal)
-- Universal grep (yes, it supports features of competing greps, but what does Universal really mean?)
-- Ultra grep (yes it is ultra fast, but "ultra" ... what? Extreme?)
+- Universal grep (yes, it supports features of competing greps, but what does Universal mean?)
+- Ultra grep (yes it is ultra fast, but ultra ... what? Extreme what?)
 - Uberty grep (sounds too über...)
 - Unzymotic grep (too fab...)
 - u grep (just about right!)
 
 ## Can I help?
 
-Absolutely! There are many ways to contribute. I may also post information on work in progress. Me or someone in the team may ask for help now and then. So check it out or contact me directly.
+Absolutely! There are many ways to contribute. Ideas can be posted as issues. Me or someone in the team may ask for help now and then.
+
+**If you like ugrep and use it, even occasionally, please ⭐️ the project**
 
 -- Robert
