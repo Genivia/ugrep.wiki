@@ -52,10 +52,10 @@ U name it. The U wasn’t used by any other grep tools I could find, so “ugrep
 
 - User friendly grep (yes it is, but that's not the only goal)
 - Universal grep (yes, it supports features of competing greps, but what does Universal really mean?)
-- Ultra grep (too extreme)
-- Uberty grep (too plenty, too über)
-- Unzymotic grep (too fab)
-- u grep (just about right)
+- Ultra grep (yes it is ultra fast, but "ultra" ... what? Extreme?)
+- Uberty grep (sounds too über...)
+- Unzymotic grep (too fab...)
+- u grep (just about right!)
 
 ## Can I help?
 
