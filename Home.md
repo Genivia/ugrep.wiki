@@ -46,7 +46,7 @@ Yes. Its speed will continue to improve and features will be added. I have ideas
 
 It's all in one [README](https://github.com/Genivia/ugrep#table-of-contents) on GitHub.
 
-## Why did you built ugrep?
+## Why did you build ugrep?
 
 We were looking for a grep tool to quickly dig trough hundreds of zip- and tar-archived project releases containing thousands of source code files, documentation files, images, and binary files. We wanted to do this without having to expand the archives, to save time and storage resources. With ugrep we have the ability to specifically search source code (with option `-t`) while ignoring everything else in these huge zip- and tar-archives. Even better, ugrep can ignore matches in strings and comments in source code using "negative patterns", e.g. with `-f c++/zap_strings -f c++/zap_comments`.
 
