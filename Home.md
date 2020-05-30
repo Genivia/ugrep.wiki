@@ -14,7 +14,7 @@ Over 1000 test cases are evaluated when you install ugrep. We at our lab (and ma
 
 ## What's new?
 
-It's fast but also offers more user-friendly features than other grep tools. It's not just trivial stuff such as _"I like it because it has a short name and smarter defaults such as colors and recursion"_ as some people would say about their favorite choice of xyzgrep. Duh... those folks probably never heard of shell aliases for short commands with default-enabled options they like.
+It's fast but also offers more user-friendly features than other grep tools. It's not just trivial stuff such as improved defaults, e.g. recursive search when no files are specified, search directories on the command line, colorize output, and if desired, ignore hidden files, enable a pager, as specified with `./build.sh`.
 
 Seriously, here are a few examples of what's new.
 
