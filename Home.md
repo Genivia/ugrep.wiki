@@ -41,6 +41,11 @@ Options `-U`, `-W` and `-X` search *binary files*, displayed as *hexdumps*:
 Option `--filter` searches *pdf and office documents*:
 <br>
 <img src="https://www.genivia.com/images/scr4.png" width="570" alt="">
+<br>
+<br>
+Option `-Z` searches for *fuzzy (approximate) matches* within an optionally specified max error:
+<br>
+<img src="https://www.genivia.com/images/scr5.png" width="570" alt="">
 
 ## Is ugrep evolving?
 
@@ -48,7 +53,7 @@ Yes. Its speed will continue to improve and features will be added. I have ideas
 
 ## Where can I find the tutorial, documentation, and examples?
 
-It's all in one [README](https://github.com/Genivia/ugrep#table-of-contents) on GitHub.
+It's all in one huge [README](https://github.com/Genivia/ugrep#table-of-contents) on GitHub.
 
 ## What does the initial U stand for in ugrep?
 
