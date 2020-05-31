@@ -66,8 +66,10 @@ U name it. The U wasn’t used by any other grep tools I could find, so “ugrep
 
 ## Can I help?
 
-Absolutely! There are many ways to contribute. Ideas can be posted as issues. Me or someone in the team may ask for help now and then.
+Absolutely! There are many ways to contribute. Ideas can be posted as issues. Me or someone in the team may also ask for help now and then.
 
-**If you like ugrep and use it, even occasionally, please ⭐️ the project**
+**A shout out and a big thank you to the project contributors:** rbnor, ribalda, theUncanny, ucifs, NightMachinary, jonassmedegaard, cdluminate, grylem, ISO8807, 0x7FFFFFFFFFFFFFFF, bolddane, and others.
+
+To thank them please ⭐️ the project.
 
 -- Robert
