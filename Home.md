@@ -14,9 +14,7 @@ Over 1000 test cases are evaluated when you install ugrep. We at our lab (and ma
 
 ## What's new?
 
-It's fast but also offers more user-friendly features than other grep tools. It's not just trivial stuff such as improved defaults: recursive search when no files are specified, search directories specified on the command line, colorize output, and if desired, ignore hidden files and enable a pager by default when installing ugrep with `./build.sh`.
-
-Seriously, here are a few examples of what's new.
+Some examples of what's new:
 
 Option `-Q` opens a *query UI* to search files and select results to output:
 <br>
