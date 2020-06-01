@@ -70,6 +70,6 @@ Absolutely! There are many ways to contribute. Ideas can be posted as issues. Me
 
 **A shout out and a big thank you to the project contributors:** rbnor, ribalda, theUncanny, ucifs, NightMachinary, jonassmedegaard, cdluminate, grylem, ISO8807, 0x7FFFFFFFFFFFFFFF, bolddane, marc-guenther, and others.
 
-To thank them please ⭐️ the project.
+**Please ⭐️ the project if you use ugrep, even occasionally, and to thank the contributors!**
 
 -- Robert
