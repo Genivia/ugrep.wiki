@@ -16,7 +16,7 @@ Over 1000 test cases are evaluated when you install ugrep. We at our lab (and ma
 
 Some examples of what's new:
 
-Option `-Q` opens a *query UI* to search files and select results to output:
+Option `-Q` opens a query UI to *search files as you type*:
 <br>
 ![](https://www.genivia.com/images/scranim.gif)
 <br>
