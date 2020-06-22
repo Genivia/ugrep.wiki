@@ -36,7 +36,7 @@ Options `-U`, `-W` and `-X` search *binary files*, displayed as *hexdumps*:
 <img src="https://www.genivia.com/images/scr3.png" width="570" alt="">
 <br>
 <br>
-Option `--filter` searches *pdf and office documents*:
+Option `--filter` searches *pdf*, *office documents*, and more:
 <br>
 <img src="https://www.genivia.com/images/scr4.png" width="570" alt="">
 <br>
