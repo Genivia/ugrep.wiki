@@ -2,11 +2,11 @@ Welcome to the 🔍 ugrep wiki!
 
 ## Why is ugrep fast, aren't all grep just as fast?
 
-Yes, ugrep is typically faster than other grep for common search patterns. See [speed comparisons](https://github.com/Genivia/ugrep#speed). Ugrep uses new methods from our research lab. For example to avoid costly CPU branching (branches that are hard to predict by the CPU's branch predictor) in favor of using specialized logic and arithmetic hashing techniques to predict matches before attempting a more expensive regex pattern match. When a possible match is predicted, a pattern match is performed with [RE/flex](https://github.com/Genivia/RE-flex). This DFA-based regex library is much faster than other libraries such as PCRE2, even when PCRE2's JIT is enabled. Also, ugrep's worker threads are optimally load balanced with "lock-free job stealing" and by utilizing efficient non-blocking/buffered asynchronous IO to avoid synchronization latencies.
+Yes, ugrep is typically much faster than other grep for common search patterns. See [speed comparisons](https://github.com/Genivia/ugrep#speed). Ugrep uses new methods from our research lab. For example to avoid costly CPU branching (branches that are hard to predict by the CPU's branch predictor) in favor of using specialized logic and arithmetic hashing techniques to predict matches before attempting a more expensive regex pattern match. When a possible match is predicted, a pattern match is performed with [RE/flex](https://github.com/Genivia/RE-flex). This DFA-based regex library is much faster than other libraries such as PCRE2, even when PCRE2's JIT is enabled. Also, ugrep's worker threads are optimally load balanced with "lock-free job stealing" and by utilizing efficient non-blocking/buffered asynchronous IO to avoid synchronization latencies.
 
 ## Why did you build ugrep?
 
-We were looking for a grep tool to quickly dig trough hundreds of zip- and tar-archived project repos with thousands of source code files, documentation files, images, and binary files. We wanted to do this without having to expand the archives, to save time and storage resources. With ugrep we have the ability to specifically search source code (with option `-t`) while ignoring everything else in these huge zip- and tar-archives. Even better, ugrep can ignore matches in strings and comments in source code using "negative patterns", e.g. with `-f c++/zap_strings -f c++/zap_comments`.
+We were looking for a grep tool to quickly dig trough hundreds of zip- and tar-archived project repos with thousands of source code files, documentation files, images, and binary files. We wanted to do this without having to expand archives, to save time and storage resources. With ugrep we have the ability to specifically search source code (with option `-t`) while ignoring everything else in these huge zip- and tar-archives. Even better, ugrep can ignore matches in strings and comments in source code using "negative patterns", e.g. with `-f c++/zap_strings -f c++/zap_comments`.
 
 ## Is ugrep mature and stable?
 
@@ -14,7 +14,7 @@ Over 1000 test cases are evaluated when you install ugrep. We at our lab (and ma
 
 ## What's new?
 
-Some examples of what's new:
+Some examples of what's new that other grep tools don't offer:
 
 Option `-Q` opens a query UI to *search files as you type*:
 <br>
