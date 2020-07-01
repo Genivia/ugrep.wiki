@@ -2,7 +2,7 @@ Welcome to the 🔍 ugrep wiki!
 
 ## Why is ugrep fast, aren't all grep just as fast?
 
-Yes, ugrep is typically much faster than other grep for common search patterns. See [speed comparisons](https://github.com/Genivia/ugrep#speed). Ugrep uses new methods from our research lab. For example to avoid costly CPU branching (branches that are hard to predict by the CPU's branch predictor) in favor of using specialized logic and arithmetic hashing techniques to predict matches before attempting a more expensive regex pattern match. When a possible match is predicted, a pattern match is performed with [RE/flex](https://github.com/Genivia/RE-flex). This DFA-based regex library is much faster than other libraries such as PCRE2, even when PCRE2's JIT is enabled. Also, ugrep's worker threads are optimally load balanced with "lock-free job stealing" and by utilizing efficient non-blocking/buffered asynchronous IO to avoid synchronization latencies.
+Yes, ugrep is typically faster than other grep for common search patterns. See [performance comparisons](https://github.com/Genivia/ugrep#speed). Ugrep uses new methods from our research. For example, to avoid costly CPU branches that are hard to predict by the CPU's branch predictor, we use our new *logic and arithmetic hashing techniques* to predict matches. When a possible match is predicted, a pattern match is performed with our [RE/flex](https://github.com/Genivia/RE-flex) library. This DFA-based regex library is much faster than other libraries such as PCRE2, even when PCRE2's JIT is enabled. In addition, ugrep's worker threads are optimally load-balanced with *lock-free job queue stealing*. We also use AVX/SSE/ARM-NEON/AArch64 instructions and utilize efficient non-blocking *asynchronous IO*.
 
 ## Why did you build ugrep?
 
@@ -10,7 +10,7 @@ We were looking for a grep tool to quickly dig trough hundreds of zip- and tar-a
 
 ## Is ugrep mature and stable?
 
-Over 1000 test cases are evaluated when you install ugrep. We at our lab (and many others) use, test, and evaluate ugrep regularly and we cannot accept errors. The [RE/flex library](https://github.com/Genivia/RE-flex)  used by ugrep for pattern matching has been around for several years. Ugrep also meets the highest quality standards (A+) for C++ source code according to [lgtm](https://lgtm.com/projects/g/Genivia/ugrep/context:cpp).
+Over 1000 test cases are evaluated when you install ugrep. We at our research lab (and many others) use, test, and evaluate ugrep regularly and we cannot accept errors. The [RE/flex library](https://github.com/Genivia/RE-flex) has been around for several years and is stable. Ugrep also meets the highest quality standards (A+) for C++ source code according to [lgtm](https://lgtm.com/projects/g/Genivia/ugrep/context:cpp).
 
 ## What's new?
 
@@ -47,11 +47,11 @@ Option `-Z` searches for *fuzzy (approximate) matches* within an optionally spec
 
 ## Is ugrep evolving?
 
-Yes. Its speed will continue to improve and features will be added. I have ideas to add new stuff.
+Yes. Its speed will continue to improve and features will be added.
 
 ## Where can I find the tutorial, documentation, and examples?
 
-It's all in one huge [README](https://github.com/Genivia/ugrep#table-of-contents) on GitHub.
+It's all in one [README](https://github.com/Genivia/ugrep#table-of-contents) on GitHub.
 
 ## What does the initial U stand for in ugrep?
 
@@ -59,16 +59,16 @@ U name it. The U wasn’t used by any other grep tools I could find, so “ugrep
 
 - User friendly grep (yes it is, but that's not the only goal)
 - Universal grep (yes, it supports features of competing greps, but what does Universal mean?)
-- Ultra grep (yes it is ultra fast, but ultra ... what? Extreme what?)
+- Ultra grep (yes it is ultra fast, but ultra ... what?)
 - Uberty grep (sounds too über...)
 - Unzymotic grep (too fab...)
-- u grep (just about right!)
+- u grep (sounds just right!)
 
 ## Can I help?
 
 Absolutely! There are many ways to contribute. Ideas can be posted as issues. Me or someone in the team may also ask for help now and then.
 
-**A shout out and a big thank you to the project contributors:** rbnor, ribalda, theUncanny, ucifs, NightMachinary, jonassmedegaard, cdluminate, grylem, ISO8807, 0x7FFFFFFFFFFFFFFF, bolddane, marc-guenther, rrthomas, illiliti, stdedos, and others.
+**A shout out and a big thank you to our heroes, the project contributors:** rbnor, ribalda, theUncanny, ucifs, NightMachinary, jonassmedegaard, cdluminate, grylem, ISO8807, 0x7FFFFFFFFFFFFFFF, bolddane, marc-guenther, rrthomas, illiliti, stdedos, and others.
 
 **Please ⭐️ the project if you use ugrep, even occasionally, and to thank the contributors for their work**
 
