@@ -45,9 +45,13 @@ Option `-Z` searches for *fuzzy (approximate) matches* within an optionally spec
 <br>
 <img src="https://www.genivia.com/images/scr5.png" width="570" alt="">
 
+## Are there any limitations?
+
+Not really. We carefully designed and gradually implemented ugrep without limits, unlike some other grep tools that warn about potential truncated output under certain conditions. For example, unlike other grep tools, there are no practical limitations on the match size for multiline patterns, even when its context (option `-C`) is large. There is no limit on the file size, which may exceed 2GB when ugrep is built for 64 bit systems. The maximum regex pattern length is 2GB. If the pattern causes excessive memory requirements due to its size and complexity, then an error message may be generated before ugrep starts searching. This should not happen in any practical use case.
+
 ## Is ugrep evolving?
 
-Yes. Its speed will continue to improve and features will be added.
+Yes. Its speed will continue to improve and new features will be added.
 
 ## Where can I find the tutorial, documentation, and examples?
 
