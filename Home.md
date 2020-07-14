@@ -26,7 +26,7 @@ Option `-t` searches files by *file type* and *predefined source code search pat
 <img src="https://www.genivia.com/images/scr1.png" width="570" alt="">
 <br>
 <br>
-Option `-z` searches *archives* (cpio, pax, tar, zip) and *compressed files* (zip, gz, bz2, xz, lzma, Z):
+Option `-z` searches *archives* (cpio, pax, tar, zip) and *compressed files* (zip, gz, bz2, xz, lzma, Z, lz4):
 <br>
 <img src="https://www.genivia.com/images/scr2.png" width="570" alt="">
 <br>
