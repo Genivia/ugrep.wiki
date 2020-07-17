@@ -6,7 +6,7 @@ Yes, ugrep is typically faster than other grep for common search patterns. See [
 
 ## Why did you build ugrep?
 
-We were looking for a grep tool to quickly dig trough hundreds of zip- and tar-archived project repos with thousands of source code files, documentation files, images, and binary files. We wanted to do this without having to expand archives, to save time and storage resources. With ugrep we have the ability to specifically search source code (with option `-t`) while ignoring everything else in these huge zip- and tar-archives. Even better, ugrep can ignore matches in strings and comments in source code using "negative patterns", e.g. with `-f c++/zap_strings -f c++/zap_comments`.
+We were looking for a grep tool to quickly dig through hundreds of zip- and tar-archived project repos with thousands of source code files, documentation files, images, and binary files. We wanted to do this without having to expand archives, to save time and storage resources. With ugrep we have the ability to specifically search source code (with option `-t`) while ignoring everything else in these huge zip- and tar-archives. Even better, ugrep can ignore matches in strings and comments in source code using "negative patterns", e.g. with `-f c++/zap_strings -f c++/zap_comments`.
 
 ## Is ugrep mature and stable?
 
@@ -47,7 +47,7 @@ Option `-Z` searches for *fuzzy (approximate) matches* within an optionally spec
 
 ## Are there any limitations?
 
-Not really. We carefully designed and gradually implemented ugrep without limits, unlike some other grep tools that warn about potential truncated output under certain conditions. For example, unlike other grep tools, there are no practical limitations on the match size for multiline patterns, even when its context (option `-C`) is large. There is no limit on the file size, which may exceed 2GB when ugrep is built for 64 bit systems. The maximum regex pattern length is 2GB. If the pattern causes excessive memory requirements due to its size and complexity, then an error message may be generated before ugrep starts searching. This should not happen in any practical use case.
+Not really. We carefully designed and gradually implemented ugrep without limits, unlike some other grep tools that warn about potential truncated output under certain conditions. For example, unlike other grep tools, there are no practical limitations on the match size for multiline patterns, even when its context (option `-C`) is large. There is no limit on the file size, which may exceed 2GB. The maximum regex pattern length is 2GB. If the pattern causes excessive memory requirements due to its size and complexity, then an error message may be generated before ugrep starts searching. This should not happen in any practical use case.
 
 ## Is ugrep evolving?
 
@@ -70,7 +70,7 @@ U name it. The U wasn’t used by any other grep tools I could find, so “ugrep
 
 ## Can I help?
 
-Absolutely! There are many ways to contribute. Ideas can be posted as issues. Me or someone in the team may also ask for help now and then.
+Absolutely! There are many ways to contribute. Suggestions can be posted as issues. Me or someone in the team may also ask for help now and then.
 
 **A shout out and a big thank you to our heroes, the project contributors:** rbnor, ribalda, theUncanny, ucifs, NightMachinary, jonassmedegaard, cdluminate, grylem, ISO8807, 0x7FFFFFFFFFFFFFFF, bolddane, marc-guenther, rrthomas, illiliti, stdedos, bmwiedemann, and others.
 
