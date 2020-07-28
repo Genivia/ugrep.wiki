@@ -51,7 +51,7 @@ Not really. We carefully designed and gradually implemented ugrep without limits
 
 ## Is ugrep evolving?
 
-Yes. Its speed will continue to improve and new features will be added.
+Yes. New features will be added and enhancements will be made. Users are actively sharing their experience with ugrep and offer their suggestions by posting them as project issues for discussion.
 
 ## Where can I find the tutorial, documentation, and examples?
 
