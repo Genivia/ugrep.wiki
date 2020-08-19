@@ -2,7 +2,7 @@ Welcome to the 🔍 ugrep wiki!
 
 ## Why is ugrep fast, aren't all grep just as fast?
 
-Ugrep is typically faster than other grep for common search patterns. See [performance comparisons](https://github.com/Genivia/ugrep#speed). Ugrep uses new methods from our research. For example, to avoid costly CPU branches that are hard to predict by the CPU's branch predictor, we use our new *logic and arithmetic hashing techniques* to predict matches. When a possible match is predicted, a pattern match is performed with our [RE/flex](https://github.com/Genivia/RE-flex) library. This DFA-based regex library is much faster than other libraries such as PCRE2, even when PCRE2's JIT is enabled. In addition, ugrep's worker threads are optimally load-balanced with *lock-free job queue stealing*. We also use AVX/SSE/ARM-NEON/AArch64 instructions and utilize efficient non-blocking *asynchronous IO*. Ugrep may not always be the fastest grep for certain (contrived) patterns that we have not yet fully optimized. We are currently focussing on new features suggested and requested by users. Further speed increases can be expected in the near future.
+Ugrep is typically faster than other grep for common search patterns. See [performance comparisons](https://github.com/Genivia/ugrep#speed). Ugrep uses new methods from our research. For example, to avoid costly CPU branches that are hard to predict by the CPU's branch predictor, we use our new *logic and arithmetic hashing techniques* to predict matches. When a possible match is predicted, a pattern match is performed with our [RE/flex](https://github.com/Genivia/RE-flex) library. This DFA-based regex library is much faster than other libraries such as PCRE2, even when PCRE2's JIT is enabled. In addition, ugrep's worker threads are optimally load-balanced with *lock-free job queue stealing*. We also use AVX/SSE/ARM-NEON/AArch64 instructions and utilize efficient non-blocking *asynchronous IO*.
 
 ## Why did you build ugrep?
 
@@ -16,7 +16,7 @@ Over 1000 test cases are evaluated when you install ugrep. We at our research la
 
 Some examples of what's new that other grep tools don't offer:
 
-Option `-Q` opens a query UI to *search files as you type*:
+Option `-Q` opens a query UI to *search files as you type* (press F1 or CTRL-Z for help and options):
 <br>
 ![](https://www.genivia.com/images/scranim.gif)
 <br>
@@ -26,7 +26,7 @@ Option `-t` searches files by *file type* and *predefined source code search pat
 <img src="https://www.genivia.com/images/scr1.png" width="570" alt="">
 <br>
 <br>
-Option `-z` searches *archives* (cpio, pax, tar, zip) and *compressed files* (zip, gz, bz2, xz, lzma, Z, lz4):
+Option `-z` searches *archives* (cpio, pax, tar, zip) and *compressed files and tarballs* (zip, gz, bz2, xz, lzma, Z, lz4):
 <br>
 <img src="https://www.genivia.com/images/scr2.png" width="570" alt="">
 <br>
