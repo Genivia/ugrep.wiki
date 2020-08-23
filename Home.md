@@ -72,7 +72,7 @@ U name it. The U wasn’t used by any other grep tools I could find, so “ugrep
 
 Absolutely! There are many ways to contribute. Suggestions can be posted as issues. Me or someone in the team may also ask for help now and then.
 
-**A shout out and a big thank you to our heroes, the project contributors:** rbnor, ribalda, theUncanny, ucifs, NightMachinary, jonassmedegaard, cdluminate, grylem, ISO8807, 0x7FFFFFFFFFFFFFFF, bolddane, marc-guenther, rrthomas, illiliti, stdedos, bmwiedemann, pete-woods, paoloschi, and others.
+**A shout out and a big thank you to our heroes, the project contributors:** rbnor, ribalda, theUncanny, ucifs, NightMachinary, jonassmedegaard, cdluminate, grylem, ISO8807, 0x7FFFFFFFFFFFFFFF, bolddane, marc-guenther, rrthomas, illiliti, stdedos, bmwiedemann, pete-woods, paoloschi, mmuman, and others.
 
 **Please ⭐️ the project if you use ugrep, even occasionally, and to thank the contributors for their work**
 
