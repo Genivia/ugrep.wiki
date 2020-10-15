@@ -2,7 +2,7 @@ Welcome to the 🔍 ugrep wiki!
 
 ## Why is ugrep fast, aren't all grep just as fast?
 
-Ugrep is typically faster than other grep for common search patterns. See [performance comparisons](https://github.com/Genivia/ugrep#speed). Ugrep uses new methods from our research. For example, to avoid costly CPU branches that are hard to predict by the CPU's branch predictor, we use our new *logic and arithmetic hashing techniques* to predict matches. When a possible match is predicted, a pattern match is performed with our [RE/flex](https://github.com/Genivia/RE-flex) library. This DFA-based regex library is much faster than other libraries such as PCRE2, even when PCRE2's JIT is enabled. In addition, ugrep's worker threads are optimally load-balanced with *lock-free job queue stealing*. We also use AVX/SSE/ARM-NEON/AArch64 instructions and utilize efficient non-blocking *asynchronous IO*.
+Ugrep is typically faster than other grep for common search patterns. See [performance comparisons](https://github.com/Genivia/ugrep#speed). Ugrep uses new methods from our research. For example, to avoid costly CPU branches that are hard to predict by the CPU's branch predictor, we use our new *logic and arithmetic hashing techniques* to predict matches. When a possible match is predicted, a pattern match is performed with our [RE/flex](https://github.com/Genivia/RE-flex) library. This DFA-based regex library is much faster to match patterns than other libraries such as PCRE2, even when PCRE2's JIT is enabled. In addition, ugrep's worker threads are optimally load-balanced with *lock-free job queue stealing*. We also use AVX/SSE/ARM-NEON/AArch64 instructions and utilize efficient non-blocking *asynchronous IO*.
 
 ## Why did you build ugrep?
 
