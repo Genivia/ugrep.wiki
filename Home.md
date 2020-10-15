@@ -10,7 +10,7 @@ We were looking for a grep tool to quickly dig through hundreds of zip- and tar-
 
 ## Is ugrep mature and stable?
 
-Over 1000 test cases are evaluated when you install ugrep. We at our research lab (and many others) use, test, and evaluate ugrep regularly and we cannot accept errors. The [RE/flex library](https://github.com/Genivia/RE-flex) has been around for several years and is stable. Ugrep also meets the highest quality standards (A+) for C++ source code according to [lgtm](https://lgtm.com/projects/g/Genivia/ugrep/context:cpp).
+Over 1000 test cases are evaluated when you install ugrep. We at our research lab (and many others) use, test, and evaluate ugrep regularly and we cannot accept errors. Our [RE/flex library](https://github.com/Genivia/RE-flex) that is used by ugrep has been around for several years and is stable. Ugrep also meets the highest quality standards (A+) for C++ source code according to [lgtm](https://lgtm.com/projects/g/Genivia/ugrep/context:cpp).
 
 ## What's new?
 
