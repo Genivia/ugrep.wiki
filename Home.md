@@ -4,7 +4,7 @@ Welcome to the 🔍 ugrep wiki!
 
 Ugrep is typically faster than other grep for common search patterns. See [performance comparisons](https://github.com/Genivia/ugrep#speed). Ugrep uses new methods from our research. For example, to avoid costly CPU branches that are hard to predict by the CPU's branch predictor, we use our new *logic and arithmetic hashing techniques* to predict matches. When a possible match is predicted, a pattern match is performed with our [RE/flex](https://github.com/Genivia/RE-flex) library. This DFA-based regex library is much faster to match patterns than other libraries such as PCRE2, even when PCRE2's JIT is enabled. In addition, ugrep's worker threads are optimally load-balanced with *lock-free job queue stealing*. We also use AVX/SSE/ARM-NEON/AArch64 instructions and utilize efficient non-blocking *asynchronous IO*.
 
-**Update:** I revealed the secrets behind ugrep's speed in a [recent talk](https://www.youtube.com/watch?v=kA7qZgmfwD8) at the [Performance Summit IV](https://performancesummitiv.splashthat.com).
+**Update:** I revealed some of the secrets behind ugrep's speed in a [recent talk](https://www.youtube.com/watch?v=kA7qZgmfwD8) at the [Performance Summit IV](https://performancesummitiv.splashthat.com).  Regex matching in ugrep uses this new technique in addition to multi-string matching.
 
 ## Why did you build ugrep?
 
@@ -72,7 +72,7 @@ U name it. The U wasn’t used by any other grep tools I could find, so “ugrep
 
 ## Can I help?
 
-Absolutely! There are many ways to contribute. Suggestions can be posted as issues. Me or someone in the team may also ask for help now and then.
+Absolutely! There are many ways to contribute. If you have a suggestion or if you're not happy with something then post it as an issue.
 
 **A shout out and a big thank you to our heroes, the project contributors:** rbnor, ribalda, theUncanny, ucifs, NightMachinary, jonassmedegaard, cdluminate, grylem, ISO8807, 0x7FFFFFFFFFFFFFFF, bolddane, marc-guenther, rrthomas, illiliti, stdedos, bmwiedemann, pete-woods, paoloschi, mmuman, alex-bender, smac89, htgoebel, gaeulbyul, dicktyr and others.
 
