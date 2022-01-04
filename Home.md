@@ -8,7 +8,7 @@ Ugrep is typically faster than other grep for common search patterns. See [perfo
 
 ## Why did you build ugrep?
 
-We were looking for a grep tool to quickly dig through hundreds of zip- and tar-archived project repos with thousands of source code files, documentation files, images, and binary files. We wanted to do this without having to expand archives, to save time and storage resources. With ugrep we have the ability to specifically search source code (with option `-t`) while ignoring everything else in these huge zip- and tar-archives. Even better, ugrep can ignore matches in strings and comments in source code using "negative patterns", e.g. with `-f c++/zap_strings -f c++/zap_comments`.
+We were looking for a grep tool to quickly dig through hundreds of zip- and tar-archived project repos with thousands of source code files, documentation files, images, and binary files. We wanted to do this without having to expand archives, to save time and storage resources. With ugrep we have the ability to specifically search source code (with option `-t`) while ignoring everything else in these huge zip- and tar-archives. Even better, ugrep can ignore matches in strings and comments in source code using "negative patterns", e.g. with pre-defined patterns `ugrep -f c++/zap_strings -f c++/zap_comments ...`.
 
 ## Is ugrep mature and stable?
 
@@ -68,13 +68,13 @@ U name it. The U wasn’t used by any other grep tools I could find, so “ugrep
 - Ultra grep (yes it is ultra fast, but ultra ... what?)
 - Uberty grep (sounds too über...)
 - Unzymotic grep (too fab...)
-- u grep (sounds just right!)
+- u grep (you grep? sounds just right!)
 
 ## Can I help?
 
 Absolutely! There are many ways to contribute. If you have a suggestion or if you're not happy with something then post it as an issue.
 
-**A shout out and a big thank you to our heroes, the project contributors:** rbnor, ribalda, theUncanny, ucifs, NightMachinary, jonassmedegaard, cdluminate, grylem, ISO8807, 0x7FFFFFFFFFFFFFFF, bolddane, marc-guenther, rrthomas, illiliti, stdedos, bmwiedemann, pete-woods, paoloschi, mmuman, alex-bender, smac89, htgoebel, gaeulbyul, dicktyr, andresroldan, AlexanderS, NapVMk, chy-causer, camuffo, trantor, essays-on-esotericism, hanyfarid, reneeotten and others.
+**A shout out and a big thank you to our heroes, the project contributors:** rbnor, ribalda, theUncanny, ucifs, NightMachinary, jonassmedegaard, cdluminate, grylem, ISO8807, 0x7FFFFFFFFFFFFFFF, bolddane, marc-guenther, rrthomas, illiliti, stdedos, bmwiedemann, pete-woods, paoloschi, mmuman, alex-bender, smac89, htgoebel, gaeulbyul, dicktyr, andresroldan, AlexanderS, NapVMk, chy-causer, camuffo, trantor, essays-on-esotericism, hanyfarid, reneeotten, wahjava, idigdoug, ericonr, juhopp and others.
 
 **Please ⭐️ the project if you use ugrep (even occasionally) to thank the contributors for their hard work!**
 
