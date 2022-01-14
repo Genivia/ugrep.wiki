@@ -1,4 +1,6 @@
-Welcome to the 🔍 ugrep wiki!
+*"Take big bites. Anything worth doing is worth overdoing."* &nbsp;&nbsp;&nbsp;&nbsp; — Robert A. Heinlein, *Time Enough for Love*
+
+Welcome to the ugrep 🔍 Wiki!
 
 ## Why is ugrep fast, aren't all grep just as fast?
 
