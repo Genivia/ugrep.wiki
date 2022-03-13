@@ -1,6 +1,8 @@
 *"Take big bites. Anything worth doing is worth overdoing."* &nbsp;&nbsp;&nbsp;&nbsp; — Robert A. Heinlein, *Time Enough for Love*
 
-Welcome to the ugrep 🔍 Wiki!
+## 🏆 Google Open Source Peer Bonus Award 🏆
+
+Very honored to receive the Google OSPB 2022 award for my work on ugrep! The official announcement will be made soon.
 
 ## Why is ugrep fast, aren't all grep just as fast?
 
