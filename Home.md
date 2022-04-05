@@ -2,7 +2,7 @@
 
 ## 🏆 Google Open Source Peer Bonus Award 🏆
 
-Very honored to receive the [Google OSPB 2022 award](https://opensource.googleblog.com/2022/03/Announcing-First-Group-of-Google-Open-Source-Peer-Bonus-Winners-in-2022.html) for my work on ugrep!
+Very honored to receive the [Google OSPB 2022 award](https://opensource.googleblog.com/2022/03/Announcing-First-Group-of-Google-Open-Source-Peer-Bonus-Winners-in-2022.html) for my work on ugrep. But let's not forget all the people who offered suggestions, comments and otherwise contributed to the project!
 
 ## Why is ugrep fast, aren't all grep just as fast?
 
