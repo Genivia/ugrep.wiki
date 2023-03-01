@@ -52,7 +52,7 @@ Option `-Z` searches for *fuzzy (approximate) matches* within an optionally spec
 <img src="https://www.genivia.com/images/scr5.png" width="570" alt="">
 <br>
 <br>
-Option `--pretty` enhances the output to the terminal.  You can specify `pretty` in a .ugrep configuration file, for example to list directory trees with option `-l` instead of the traditional flat grep list: 
+Option `--pretty` enhances the output to the terminal.  You can specify `pretty` in a .ugrep configuration file so that `ug -l` lists directory trees instead of the traditional flat grep list: 
 <br>
 <img src="https://www.genivia.com/images/scr6.png" width="570" alt="">
 
