@@ -54,7 +54,7 @@ Option `-Z` searches for *fuzzy (approximate) matches* within an optionally spec
 <br>
 Option `--pretty` enhances the output to the terminal.  You can specify `pretty` in a .ugrep configuration file to list directory trees with option `-l` instead of the traditional flat grep list: 
 <br>
-<img src="https://www.genivia.com/images/scr5.png" width="570" alt="">
+<img src="https://www.genivia.com/images/scr6.png" width="570" alt="">
 
 ## Are there any limitations?
 
