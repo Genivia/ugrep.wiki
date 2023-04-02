@@ -55,6 +55,11 @@ Option `-Z` searches for *fuzzy (approximate) matches* within an optionally spec
 Option `--pretty` enhances the output to the terminal.  You can specify `pretty` in a .ugrep configuration file so that `ug -l` lists directory trees instead of the traditional flat grep list: 
 <br>
 <img src="https://www.genivia.com/images/scr6.png" width="570" alt="">
+<br>
+<br>
+Context options `-ABC` also works with option `-o` to display the context of the only-matching pattern part on a line to fit the specified number of columns: 
+<br>
+<img src="https://www.genivia.com/images/scr7.png" width="570" alt="">
 
 ## Are there any limitations?
 
