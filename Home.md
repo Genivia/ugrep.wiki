@@ -59,7 +59,7 @@ Option `--pretty` enhances the output to the terminal.  You can specify `pretty`
 <img src="https://www.genivia.com/images/scr6.png" width="570" alt="">
 <br>
 <br>
-Context options `-ABC` also works with option `-o` to display the context of the only-matching pattern part on a line to fit the specified number of columns. **This is particularly useful when searching files with very long lines:**
+Context options `-ABC` also work with option `-o` to display the context of the only-matching pattern part on a line, by fitting the match in the specified number of columns. **This is particularly useful when searching files with very long lines!**
 <br>
 <img src="https://www.genivia.com/images/scr7.png" width="570" alt="">
 
