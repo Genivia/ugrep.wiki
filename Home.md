@@ -4,13 +4,20 @@
 
 Very honored to receive the [Google OSPB 2022 award](https://opensource.googleblog.com/2022/03/Announcing-First-Group-of-Google-Open-Source-Peer-Bonus-Winners-in-2022.html) for my work on ugrep. But let's not forget all the people who offered suggestions, comments and otherwise contributed to the project!
 
+## Development roadmap
+
+Ugrep has a clear roadmap. Ugrep is already the fastest and most feature-rich grep utility. But ugrep is relatively new, so there is still some room for improvement:
+
+- when working on improvements and additions to ugrep, the highest priority is testing and quality assurance to make sure ugrep has zero bugs and is 100% reliable, my nightmare would be something like [ripgrep's serious bugs](https://github.com/BurntSushi/ripgrep/issues/2518) that I actually uncovered and shared while benchmarking
+- continue to make ugrep faster, see [my latest blog article](https://www.genivia.com/ugrep.html) demonstrating with a reproducible benchmark that ugrep beats GNU grep and ripgrep in terms of raw performance
+- share more performance data with the community to show once and for all that ugrep's performance beats other grep
+- improve the interactive TUI with a split screen
+- add high-performance file indexing to accelerate cold search performance, see my [development implementation ugrep-indexer](https://github.com/Genivia/ugrep-indexer) for details on a new *monotonic indexing method*
+- improve localization/internationalization and associated regex pattern syntax. Ugrep also offers PCRE2 matching, so you're not limited, but it is nicer to improve support by default
+
 ## Why is ugrep fast, aren't all grep just as fast?
 
-Ugrep is typically faster than other grep for common search patterns. See [performance comparisons](https://github.com/Genivia/ugrep#speed). Ugrep uses new methods from our research. For example, to avoid costly CPU branches that are hard to predict by the CPU's branch predictor, ugrep uses a new *logic and arithmetic hashing technique* to predict matches. When a possible match is predicted, a pattern match is performed with our [RE/flex](https://github.com/Genivia/RE-flex) library. This DFA-based regex library is much faster to match patterns than other libraries such as PCRE2, even when PCRE2's JIT is enabled. In addition, ugrep's worker threads are optimally load-balanced with *lock-free job queue stealing*. We also use AVX/SSE/ARM-NEON/AArch64 instructions and utilize efficient non-blocking *asynchronous IO*.
-
-## Secrets revealed!
-
-The new method I've invented and implemented in ugrep is presented in [my talk](https://www.youtube.com/watch?v=kA7qZgmfwD8) at the [Performance Summit IV](https://performancesummitiv.splashthat.com). I've added more details in [this article](https://www.genivia.com/ugrep.html). Regex pattern matching in ugrep uses this new technique in addition to multi-string matching.
+The new method I've invented and implemented in ugrep is presented in [my talk](https://www.youtube.com/watch?v=kA7qZgmfwD8) at the [Performance Summit IV](https://performancesummitiv.splashthat.com). I also explain in more detail [the new method and performance results in my article](https://www.genivia.com/ugrep.html). Ugrep is faster than all other grep tools for common search patterns and usage scenarios. See for example [performance comparisons](https://github.com/Genivia/ugrep#speed). Ugrep uses new methods from our research. Ugrep uses a new *logic and arithmetic hashing technique* to predict matches. When a possible match is predicted, a pattern match is performed with our [RE/flex](https://github.com/Genivia/RE-flex) library. This DFA-based regex library is much faster to match patterns than other libraries such as PCRE2, even when PCRE2's JIT is enabled. In addition, ugrep's worker threads are optimally load-balanced. We also use AVX/SSE/ARM-NEON/AArch64 instructions and utilize efficient non-blocking asynchronous IO.
 
 ## Why did you build ugrep?
 
