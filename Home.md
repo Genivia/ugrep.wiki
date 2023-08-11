@@ -8,11 +8,11 @@ Very honored to receive the [Google OSPB 2022 award](https://opensource.googlebl
 
 Ugrep has a clear roadmap. Ugrep is already the fastest and most feature-rich grep utility. But ugrep is relatively new, so there is still some room for improvement:
 
-- when working on improvements and additions to ugrep, the highest priority is testing and quality assurance to make sure ugrep has zero bugs and is 100% reliable, my nightmare would be something like [ripgrep's serious bugs](https://github.com/BurntSushi/ripgrep/issues/2518) that I actually uncovered and shared while benchmarking
-- continue to make ugrep faster, see [my latest blog article](https://www.genivia.com/ugrep.html) demonstrating with a reproducible benchmark that ugrep beats GNU grep and ripgrep in terms of raw performance
-- share more performance data with the community to show once and for all that ugrep's performance beats other grep
+- when working on improvements and additions to ugrep, the highest priority is testing and quality assurance to make sure ugrep has no bugs and is 100% reliable, my nightmare would be something like [ripgrep's serious bugs](https://github.com/BurntSushi/ripgrep/issues/2518) that I actually uncovered while benchmarking ugrep
+- make ugrep even faster, see [my latest blog article](https://www.genivia.com/ugrep.html) demonstrating with a reproducible benchmark that ugrep beats GNU grep and ripgrep in terms of raw performance
+- share reproducible performance data with the community
 - improve the interactive TUI with a split screen
-- add high-performance file indexing to accelerate cold search performance, see my [development implementation ugrep-indexer](https://github.com/Genivia/ugrep-indexer) for details on a new *monotonic indexing method*
+- add high-performance file indexing to accelerate cold search performance, see my [ugrep-indexer](https://github.com/Genivia/ugrep-indexer) for details on a new kind of indexing method that I call a *monotonic indexer*
 - improve localization/internationalization and associated regex pattern syntax. Ugrep also offers PCRE2 matching, so you're not limited, but it is nicer to improve support by default
 
 ## Why is ugrep fast, aren't all grep just as fast?
