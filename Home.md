@@ -8,7 +8,7 @@ Very honored to receive the [Google OSPB 2022 award](https://opensource.googlebl
 
 Ugrep has a clear roadmap. Ugrep is already the fastest and most feature-rich grep utility. But ugrep is relatively new, so there is still some room for improvement:
 
-- when working on improvements and additions to ugrep, the highest priority is testing and quality assurance to make sure ugrep has no bugs and is 100% reliable, my nightmare would be something like [ripgrep's serious bugs](https://github.com/BurntSushi/ripgrep/issues/2518) that I actually uncovered while benchmarking ugrep
+- when working on improvements and additions to ugrep, the highest priority is testing and quality assurance to continue to make sure ugrep has no bugs and is 100% reliable, my nightmare would be something like [ripgrep's serious bugs](https://github.com/BurntSushi/ripgrep/issues/2518) that I actually uncovered while benchmarking ugrep
 - make ugrep even faster, see [my latest blog article](https://www.genivia.com/ugrep.html) demonstrating with a reproducible benchmark that ugrep beats GNU grep and ripgrep in terms of raw performance
 - share reproducible performance data with the community
 - improve the interactive TUI with a split screen
