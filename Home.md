@@ -6,22 +6,24 @@ Very honored to receive the [Google OSPB 2022 award](https://opensource.googlebl
 
 ## Development roadmap
 
-Ugrep has a clear roadmap. Ugrep is already the fastest and most feature-rich grep utility. But ugrep is relatively new, so there is still some room for improvement:
+Ugrep has a clear roadmap. Ugrep is already the fastest and most feature-rich grep utility. But ugrep is relatively new, so there is still some room for new features and improvements:
 
 - the highest priority is testing and quality assurance to continue to make sure ugrep has no bugs and is reliable
 - make ugrep even faster, see [my latest blog article](https://www.genivia.com/ugrep.html) demonstrating with a reproducible benchmark that ugrep beats GNU grep and ripgrep in terms of raw performance
-- share more reproducible performance data with the community
 - improve the interactive TUI with a split screen
 - listen to users to improve ugrep with new features
-- add high-performance file indexing to accelerate cold search performance, see my [ugrep-indexer](https://github.com/Genivia/ugrep-indexer) for details on a new kind of indexing method that I call a *monotonic indexer*
-
-## Why is ugrep fast, aren't all grep just as fast?
-
-The new method I've invented and implemented in ugrep is presented in [my talk](https://www.youtube.com/watch?v=kA7qZgmfwD8) at the [Performance Summit IV](https://performancesummitiv.splashthat.com). I also explain in more detail [the new method and performance results in my article](https://www.genivia.com/ugrep.html). Ugrep is faster than all other grep tools for common search patterns and usage scenarios. See for example [performance comparisons](https://github.com/Genivia/ugrep#speed). Ugrep uses new methods from our research. Ugrep uses a new *logic and arithmetic hashing technique* to predict matches. When a possible match is predicted, a pattern match is performed with our [RE/flex](https://github.com/Genivia/RE-flex) library. This DFA-based regex library is much faster to match patterns than other libraries such as PCRE2, even when PCRE2's JIT is enabled. In addition, ugrep's worker threads are optimally load-balanced. We also use AVX/SSE/ARM-NEON/AArch64 instructions and utilize efficient non-blocking asynchronous IO.
+- add [file indexing](https://github.com/Genivia/ugrep-indexer) to speed up cold search performance
+- share more reproducible performance data with the community
 
 ## Why did you build ugrep?
 
-We were looking for a grep tool to quickly dig through hundreds of zip- and tar-archived project repos with thousands of source code files, documentation files, images, and binary files. We wanted to do this without having to expand archives, to save time and storage resources. With ugrep we have the ability to specifically search source code (with option `-t`) while ignoring everything else in these huge zip- and tar-archives. Even better, ugrep can ignore matches in strings and comments in source code using "negative patterns", e.g. with pre-defined patterns `ugrep -f c++/zap_strings -f c++/zap_comments ...`. To keep ugrep clean BSD-3 source code unencumbered by GPL or LGPL terms and conditions, I wrote my own tar, zip, pax and cpio unarchivers from scratch in C++ that call external decompression libraries linked with ugrep.
+We were looking for an efficient grep tool to quickly dig through hundreds of zip- and tar-archived project repos with thousands of source code files, documentation files, images, and binary files. We wanted to do this without having to expand archives, to save time and storage resources. With ugrep we have the ability to specifically search source code (with option `-t`) while ignoring everything else in these huge zip- and tar-archives. Even better, ugrep can ignore matches in strings and comments in source code using "negative patterns", e.g. with pre-defined patterns `ugrep -f c++/zap_strings -f c++/zap_comments ...`. To keep ugrep clean BSD-3 source code unencumbered by GPL or LGPL terms and conditions, I wrote my own tar, zip, pax and cpio unarchivers from scratch in C++ that call external decompression libraries *linked* with ugrep.
+
+Later on, we started to make ugrep a lot faster (see the part below). After that, many users offered suggestions to add more features, such as Boolean search queries, fuzzy search, improved TUI, binary search with hexdumps, and file indexing.
+
+## Why is ugrep fast, aren't all grep just as fast?
+
+Ugrep uses the new method I presented in [my talk](https://www.youtube.com/watch?v=kA7qZgmfwD8) at the [Performance Summit IV](https://performancesummitiv.splashthat.com). I explain in more detail [the new method and performance results in my article](https://www.genivia.com/ugrep.html). Ugrep is faster than all other grep tools for common search patterns and usage scenarios. See for example [performance comparisons](https://github.com/Genivia/ugrep#speed). Ugrep uses new methods from our research. Ugrep uses a new *logic and arithmetic hashing technique* to predict matches. When a possible match is predicted, a pattern match is performed with our [RE/flex](https://github.com/Genivia/RE-flex) library. This DFA-based regex library is much faster to match patterns than other libraries such as PCRE2, even when PCRE2's JIT is enabled. In addition, ugrep's worker threads are optimally load-balanced. We also use AVX/SSE/ARM-NEON/AArch64 instructions and utilize efficient non-blocking asynchronous IO.
 
 ## Is ugrep mature and stable?
 
@@ -73,10 +75,6 @@ Context options `-ABC` also work with option `-o` to display the context of the 
 ## Are there any limitations?
 
 Not really. We carefully designed and gradually implemented ugrep without limits, unlike some other grep tools that warn about potential truncated output under certain conditions. For example, unlike other grep tools, there are no practical limitations on the match size for multiline patterns, even when its context (option `-C`) is large. There is no limit on the file size, which may exceed 2GB. The maximum regex pattern length is 2GB. If the pattern causes excessive memory requirements due to its size and complexity, then an error message may be generated before ugrep starts searching. This should not happen in any practical use case.
-
-## Is ugrep evolving?
-
-Yes. New features will be added. Further speed enhancements can be expected too. We also listen to ugrep users. Users are actively sharing their experience with ugrep. You can share suggestions for features by posting them as project issues for enhancements.
 
 ## Where can I find the tutorial, documentation, and examples?
 
