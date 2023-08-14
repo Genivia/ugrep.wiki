@@ -8,12 +8,12 @@ Very honored to receive the [Google OSPB 2022 award](https://opensource.googlebl
 
 Ugrep has a clear roadmap. Ugrep is already the fastest and most feature-rich grep utility. But ugrep is relatively new, so there is still some room for improvement:
 
-- when working on improvements and additions to ugrep, the highest priority is testing and quality assurance to continue to make sure ugrep has no bugs and is 100% reliable, my nightmare would be something like [ripgrep's serious bugs](https://github.com/BurntSushi/ripgrep/issues/2518) that I actually uncovered while benchmarking ugrep
+- the highest priority is testing and quality assurance to continue to make sure ugrep has no bugs and is reliable
 - make ugrep even faster, see [my latest blog article](https://www.genivia.com/ugrep.html) demonstrating with a reproducible benchmark that ugrep beats GNU grep and ripgrep in terms of raw performance
-- share reproducible performance data with the community
+- share more reproducible performance data with the community
 - improve the interactive TUI with a split screen
+- listen to users to improve ugrep with new features
 - add high-performance file indexing to accelerate cold search performance, see my [ugrep-indexer](https://github.com/Genivia/ugrep-indexer) for details on a new kind of indexing method that I call a *monotonic indexer*
-- improve localization/internationalization and associated regex pattern syntax. Ugrep also offers PCRE2 matching, so you're not limited, but it is nicer to improve support by default
 
 ## Why is ugrep fast, aren't all grep just as fast?
 
@@ -21,11 +21,11 @@ The new method I've invented and implemented in ugrep is presented in [my talk](
 
 ## Why did you build ugrep?
 
-We were looking for a grep tool to quickly dig through hundreds of zip- and tar-archived project repos with thousands of source code files, documentation files, images, and binary files. We wanted to do this without having to expand archives, to save time and storage resources. With ugrep we have the ability to specifically search source code (with option `-t`) while ignoring everything else in these huge zip- and tar-archives. Even better, ugrep can ignore matches in strings and comments in source code using "negative patterns", e.g. with pre-defined patterns `ugrep -f c++/zap_strings -f c++/zap_comments ...`. To keep ugrep clean BSD-3 source code unencumbered by GPL or LGPL terms and conditions, I wrote my own tar, zip, pax and cpio unarchivers from scratch in C++ that call external decompression libraries *linked* with ugrep.
+We were looking for a grep tool to quickly dig through hundreds of zip- and tar-archived project repos with thousands of source code files, documentation files, images, and binary files. We wanted to do this without having to expand archives, to save time and storage resources. With ugrep we have the ability to specifically search source code (with option `-t`) while ignoring everything else in these huge zip- and tar-archives. Even better, ugrep can ignore matches in strings and comments in source code using "negative patterns", e.g. with pre-defined patterns `ugrep -f c++/zap_strings -f c++/zap_comments ...`. To keep ugrep clean BSD-3 source code unencumbered by GPL or LGPL terms and conditions, I wrote my own tar, zip, pax and cpio unarchivers from scratch in C++ that call external decompression libraries linked with ugrep.
 
 ## Is ugrep mature and stable?
 
-Over 1000 test cases are evaluated when you install ugrep. We at our research lab (and many others) use, test, and evaluate ugrep regularly and we cannot accept errors. Our [RE/flex library](https://github.com/Genivia/RE-flex) that is used by ugrep has been around for several years and is stable. Ugrep also meets the highest quality standards (A+) for C++ source code according to [lgtm](https://lgtm.com/projects/g/Genivia/ugrep/context:cpp). We continue field-testing ugrep. If there is any problem, let us know by opening an issue, so everyone benefits!
+We at our research lab (and many others) use, test, and evaluate ugrep regularly and we cannot accept errors. Our [RE/flex library](https://github.com/Genivia/RE-flex) that is used by ugrep has been around for several years and is stable. Ugrep also meets the highest quality standards (A+) for C++ source code according to [lgtm](https://lgtm.com/projects/g/Genivia/ugrep/context:cpp). We continue field-testing ugrep. If there is any problem, let us know by opening an issue, so everyone benefits!
 
 ## What's new?
 
