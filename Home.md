@@ -13,7 +13,7 @@ Ugrep has a clear roadmap. Ugrep is already the fastest and most feature-rich gr
 - improve the interactive TUI with a split screen
 - listen to users to improve ugrep with new features
 - add [file indexing](https://github.com/Genivia/ugrep-indexer) to speed up cold search performance
-- share more reproducible performance data with the community
+- share [reproducible performance data](https://github.com/Genivia/ugrep-benchmarks) with the community
 
 ## Why did you build ugrep?
 
