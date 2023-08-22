@@ -87,6 +87,7 @@ U name it. The U wasn’t used by any other grep tools I could find, so “ugrep
 - User friendly grep (yes it is, but that's not the only goal)
 - Universal grep (yes, it supports features of competing greps, but what does Universal mean?)
 - Ultra grep (yes it is ultra fast, but ultra ... what?)
+- Ultimate grep (not there yet, but soon...?)
 - Uberty grep (sounds too über...)
 - Unzymotic grep (too fab...)
 - u grep (you grep? sounds just right!)
