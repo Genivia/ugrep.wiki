@@ -2,7 +2,7 @@
 
 ## New official ugrep web site
 
-**[ugrep.com](https://ugrep.com)**
+**[ugrep.com](https://ugrep.com)** with a helpful and compact user guide.
 
 ## 🏆 Google Open Source Peer Bonus Award 🏆
 
