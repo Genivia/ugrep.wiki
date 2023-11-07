@@ -10,14 +10,12 @@ Very honored to receive the [Google OSPB 2022 award](https://opensource.googlebl
 
 ## Development roadmap
 
-Ugrep has a clear roadmap. Ugrep is already the fastest and most feature-rich grep utility. But ugrep is relatively new, so there is still some room for new features and improvements:
+Ugrep has a clear roadmap. Ugrep is relatively new, so there is still some room for new features and improvements:
 
 - the highest priority is testing and quality assurance to continue to make sure ugrep has no bugs and is reliable
-- make ugrep even faster, see [my latest blog article](https://www.genivia.com/ugrep.html) demonstrating with a reproducible benchmark that ugrep beats GNU grep and ripgrep in terms of raw performance
-- improve the interactive TUI with a split screen
-- listen to users to improve ugrep with new features
-- add [file indexing](https://github.com/Genivia/ugrep-indexer) to speed up cold search performance
-- share [reproducible performance data](https://github.com/Genivia/ugrep-benchmarks) with the community
+- make ugrep even faster, see [benchmarks](https://github.com/Genivia/ugrep-benchmarks)
+- listen to users to improve ugrep
+- continue developing ugrep [file indexing](https://github.com/Genivia/ugrep-indexer) to speed up cold search performance
 
 ## Why did you build ugrep?
 
