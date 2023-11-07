@@ -78,21 +78,18 @@ Context options `-ABC` also work with option `-o` to display the context of the 
 
 Not really. We carefully designed and gradually implemented ugrep without limits, unlike some other grep tools that warn about potential truncated output under certain conditions. For example, unlike other grep tools, there are no practical limitations on the match size for multiline patterns, even when its context (option `-C`) is large. There is no limit on the file size, which may exceed 2GB. The maximum regex pattern length is 2GB. If the pattern causes excessive memory requirements due to its size and complexity, then an error message may be generated before ugrep starts searching. This should not happen in any practical use case.
 
-## Where can I find the tutorial, documentation, and examples?
-
-It's all in one [README](https://github.com/Genivia/ugrep#table-of-contents) on GitHub.
-
 ## What does the initial U stand for in ugrep?
 
 U name it. The U wasn’t used by any other grep tools I could find, so “ugrep” was a logical choice. But if you really must, take a pick:
 
-- User friendly grep (yes it is, but that's not the only goal)
-- Universal grep (yes, it supports features of competing greps, but what does Universal mean?)
-- Ultra grep (yes it is ultra fast, but ultra ... what?)
-- Ultimate grep (not there yet, but soon...?)
+- User friendly grep (not very meaningful, but OK...)
+- Universal grep (includes features of other grep, but "Universal" means much more than that...)
+- Unicode grep (ugrep is not the only grep that supports Unicode though)
+- Ultra grep (yes it is fast, but "ultra" in general is a bit over the top...)
+- Ultimate grep (not there yet, if ever, ha ha...)
 - Uberty grep (sounds too über...)
 - Unzymotic grep (too fab...)
-- u grep (you grep? sounds just right!)
+- u grep ("you grep"? Maybe that sounds just right!)
 
 ## Can I help?
 
