@@ -1,6 +1,6 @@
 *"Take big bites. Anything worth doing is worth overdoing."* &nbsp;&nbsp;&nbsp;&nbsp; — Robert A. Heinlein, *Time Enough for Love*
 
-## New official ugrep web site
+## ugrep user guide
 
 **[ugrep.com](https://ugrep.com)** with a helpful and compact user guide.
 
@@ -98,5 +98,7 @@ Absolutely! There are many ways to contribute. If you have a suggestion or if yo
 **A shout out and a big thank you to our heroes, the project contributors:** rbnor, ribalda, theUncanny, ucifs, NightMachinary, jonassmedegaard, cdluminate, grylem, ISO8807, 0x7FFFFFFFFFFFFFFF, bolddane, marc-guenther, rrthomas, illiliti, stdedos, bmwiedemann, pete-woods, paoloschi, mmuman, alex-bender, smac89, htgoebel, gaeulbyul, dicktyr, andresroldan, AlexanderS, NapVMk, chy-causer, camuffo, trantor, essays-on-esotericism, hanyfarid, reneeotten, wahjava, idigdoug, ericonr, juhopp, emaste, zoomosis, ChrisMoutsos, wimstefan, navarroaxel, korziner, carlwgeorge and others.
 
 **Please ⭐️ the project if you use ugrep (even occasionally) to thank the contributors for their hard work!**
+
+No fake stargazers. Remain honest. Help, not hinder.
 
 -- Robert
